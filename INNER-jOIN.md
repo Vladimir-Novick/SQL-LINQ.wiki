@@ -1,4 +1,3 @@
-### INNER JOIN
 
 SQL:
 
