@@ -31,6 +31,8 @@
                             orderby word.Length, word.Substring(0, 1) descending  
                             select word;  
 
+               var query = dataList.OrderBy(s => s.Key);
+
 ### Filter:
 
                  IEnumerable<string> query = from word in words  
