@@ -1,12 +1,14 @@
 SQL - GROUP BY : 
                  
                 SELECT deptno, MIN(sal), MAX(sal)
-                      FROM emp WHERE job = ‘CLERK’ 
+                      FROM emp
+                      WHERE job = ‘CLERK’ 
                       GROUP BY deptno;
 SQL - HAVING :
 
                 SELECT deptno, MIN(sal), MAX(sal)
-                       FROM emp WHERE job = ‘CLERK’ 
+                       FROM emp 
+                       WHERE job = ‘CLERK’ 
                        GROUP BY deptno 
                        HAVING MIN(sal) < 1000;
 
@@ -34,9 +36,12 @@ LINQ - GROUP BY and WHERE:
                               orderby sg.Key 
                                     select new { sg.Key, sg };
 
-in Method syntax
+LINQ - GROUP BY and WHERE: in Method syntax
 
                var groups= dataList.Where(c => c.StandardID > 0 ).GroupBy(s => s.Key);
+
+
+
 
 
                
