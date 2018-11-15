@@ -42,6 +42,17 @@ ToLookup is only applicable in Method syntax. ToLookup is not supported in the q
 
                var groups= dataList.Where(c => c.StandardID > 0 ).GroupBy(s => s.Key);
 
+### GROUP JOIN
+
+           var groupJoin = dataList.GroupJoin(keyList,  //inner sequence
+                            std => std.StandardID, //outerKeySelector 
+                            s => s.StandardID,     //innerKeySelector
+                            (std, stGroup) => new // resultSelector 
+                            {
+                                groups= stGroup,
+                                Name = std.StandardName
+                            });
+
 
 
 
