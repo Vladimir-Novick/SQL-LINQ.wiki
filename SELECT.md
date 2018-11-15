@@ -50,6 +50,10 @@
                                         where s.Age < 20
                                         select s;
 
+                   var filteredResult = studentList
+                                       .Where(s => s.Age > 12)
+                                       .Where(s => s.Age < 20);
+
 ### Projection:
 
                   var query = from word in words  
