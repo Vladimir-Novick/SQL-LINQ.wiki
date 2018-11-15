@@ -5,8 +5,20 @@
         INNER JOIN Add_table pm ON pm.Id=T.Id
       
 # LINQ: 
+   Join is like inner join of SQL. 
 
-        var query = MainTable.Join(Add_table,
+        var innerJoin = MainTable.Join(Add_table,
                                 mainT => mainT.Id, // Primary Key
                                 addT => addT.Id, // Foreign Key
                                 (mainT, addT) => new { data = mainT, meta = addT });
+
+        var groupJoin = dataList.GroupJoin(keyList,  //inner sequence
+                                std => std.StandardID, //outerKeySelector 
+                                s => s.StandardID,     //innerKeySelector
+                                (std, stGroup) => new // resultSelector 
+                                {
+                                    groups= stGroup,
+                                    Name = std.StandardName
+                                });
+
+
