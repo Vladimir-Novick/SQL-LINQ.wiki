@@ -45,6 +45,11 @@
                                   where s.age > 12 && s.age < 20
                                   select new { StudentName = s.StudentName };
 
+                   var filteredResult = from s in studentList
+                                        where s.Age > 12
+                                        where s.Age < 20
+                                        select s;
+
 ### Projection:
 
                   var query = from word in words  
