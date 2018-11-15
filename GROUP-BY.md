@@ -38,6 +38,8 @@ ToLookup is only applicable in Method syntax. ToLookup is not supported in the q
 
 ### LINQ - GROUP BY and WHERE: in Method syntax
 
+               var groups= dataList.GroupBy(s => s.Key);
+
                var groups= dataList.Where(c => c.StandardID > 0 ).GroupBy(s => s.Key);
 
 
