@@ -33,6 +33,8 @@
 
                var query = dataList.OrderBy(s => s.Key);
 
+               var query = dataList.OrderByDescending(s => s.Key);
+
 ### Filter:
 
                  IEnumerable<string> query = from word in words  
