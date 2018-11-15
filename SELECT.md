@@ -1,4 +1,4 @@
-SQL
+# SQL
 
           SELECT ename, job, sal
                  FROM emp ;
@@ -7,13 +7,50 @@ SQL
                  FROM emp 
                  ORDER BY name;
 
+          SELECT ename, job, sal
+                 FROM emp 
+                 ORDER BY name DESC;
 
-LINQ :
+
+# LINQ :
 
         IEnumerable<myClass> query = from c in dataList
                             select c; 
 
-        var query = from c in dataList
-                            orderby c.Key
-                            select c; 
+### Sort:
+
+               IEnumerable<string> query = from word in words  
+                            orderby word.Length  
+                            select word; 
+							
+							
+                IEnumerable<string> query = from word in words  
+                            orderby word.Length, word.Substring(0, 1) descending  
+                            select word;  
+
+### Filter:
+
+                 IEnumerable<string> query = from word in words  
+                            where word.Length == 3  
+                            select word;  
+
+                  var studentNames = studentList.Where(s => s.Age > 18)
+                              .Where(s => s.StandardID > 0)
+                              .Select(s => s.StudentName);
+
+                  var teenStudentsName = from s in studentList
+                                  where s.age > 12 && s.age < 20
+                                  select new { StudentName = s.StudentName };
+
+### Projection:
+
+                  var query = from word in words  
+                              select word.Substring(0, 1);  
+
+### SelectMany
+
+                 var query = from phrase in phrases  
+                            from word in phrase.Split(' ')  
+                            select word;  
+
 
