@@ -25,6 +25,10 @@
               var query = from word in words  
                             orderby word.Length  
                             select word; 
+
+              var query = from s in studentList
+                             orderby s.StudentName, s.Age 
+                             select new { s.StudentName, s.Age };
 							
 							
                 var query = from word in words  
@@ -62,6 +66,9 @@
 
                   var query = from word in words  
                               select word.Substring(0, 1);  
+
+                  var query = from s in studentList
+                              select new { s.StudentName, s.Age };
 
 ### SelectMany
 
