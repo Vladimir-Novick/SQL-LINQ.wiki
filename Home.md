@@ -1,4 +1,4 @@
-SQL - LINQ comparation
+SQL and LINQ comparison
 
 [SQL](https://www.w3schools.com/sql/default.asp) is a standard language for storing, manipulating and retrieving data in databases.
 
