@@ -11,6 +11,9 @@
                  FROM emp 
                  ORDER BY name DESC;
 
+          SELECT ename, sal, dname, loc 
+                 FROM emp, dept 
+                 WHERE emp.deptno = dept.deptno AND sal >= 3000;
 
 # LINQ :
 
@@ -19,12 +22,12 @@
 
 ### Sort:
 
-               IEnumerable<string> query = from word in words  
+              var query = from word in words  
                             orderby word.Length  
                             select word; 
 							
 							
-                IEnumerable<string> query = from word in words  
+                var query = from word in words  
                             orderby word.Length, word.Substring(0, 1) descending  
                             select word;  
 
