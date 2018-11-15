@@ -1,10 +1,10 @@
-SQL - GROUP BY : 
+### SQL - GROUP BY : 
                  
                 SELECT deptno, MIN(sal), MAX(sal)
                       FROM emp
                       WHERE job = ‘CLERK’ 
                       GROUP BY deptno;
-SQL - HAVING :
+###  HAVING :
 
                 SELECT deptno, MIN(sal), MAX(sal)
                        FROM emp 
@@ -12,7 +12,7 @@ SQL - HAVING :
                        GROUP BY deptno 
                        HAVING MIN(sal) < 1000;
 
-LINQ - GROUP BY:
+# LINQ 
 
                var groups= from s in dataList
                               group s by s.StandardID into sg
@@ -28,7 +28,7 @@ ToLookup is only applicable in Method syntax. ToLookup is not supported in the q
                var lookupResult = dataList.ToLookup(s => s.Key);
 
 
-LINQ - GROUP BY and WHERE:
+### LINQ - GROUP BY and WHERE:
 
               var groups= from s in dataList
                               where s.StandardID > 0
@@ -36,7 +36,7 @@ LINQ - GROUP BY and WHERE:
                               orderby sg.Key 
                                     select new { sg.Key, sg };
 
-LINQ - GROUP BY and WHERE: in Method syntax
+### LINQ - GROUP BY and WHERE: in Method syntax
 
                var groups= dataList.Where(c => c.StandardID > 0 ).GroupBy(s => s.Key);
 
