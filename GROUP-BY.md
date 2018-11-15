@@ -1,12 +1,43 @@
-GROUP BY : 
+SQL - GROUP BY : 
                  
                 SELECT deptno, MIN(sal), MAX(sal)
                       FROM emp WHERE job = ‘CLERK’ 
                       GROUP BY deptno;
-HAVING :
+SQL - HAVING :
 
                 SELECT deptno, MIN(sal), MAX(sal)
                        FROM emp WHERE job = ‘CLERK’ 
                        GROUP BY deptno 
                        HAVING MIN(sal) < 1000;
+
+LINQ - GROUP BY:
+
+               var groups= from s in dataList
+                              group s by s.StandardID into sg
+                              orderby sg.Key 
+                                    select new { sg.Key, sg };
+Method syntax:
+
+               var groups= dataList.GroupBy(s => s.Key);
+
+ToLookup is the same as GroupBy; the only difference is GroupBy execution is deferred, whereas ToLookup execution is immediate.
+ToLookup is only applicable in Method syntax. ToLookup is not supported in the query syntax.
+
+               var lookupResult = dataList.ToLookup(s => s.Key);
+
+
+LINQ - GROUP BY and WHERE:
+
+              var groups= from s in dataList
+                              where s.StandardID > 0
+                              group s by s.StandardID into sg
+                              orderby sg.Key 
+                                    select new { sg.Key, sg };
+
+in Method syntax
+
+               var groups= dataList.Where(c => c.StandardID > 0 ).GroupBy(s => s.Key);
+
+
+               
 
