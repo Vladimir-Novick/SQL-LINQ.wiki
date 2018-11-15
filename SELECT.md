@@ -1,8 +1,10 @@
-# SQL
+# **SQL**
+***
+
 
           SELECT ename, job, sal
                  FROM emp ;
-
+### ORDER BY
           SELECT ename, job, sal
                  FROM emp 
                  ORDER BY name;
@@ -10,12 +12,19 @@
           SELECT ename, job, sal
                  FROM emp 
                  ORDER BY name DESC;
-
+### WHERE
           SELECT ename, sal, dname, loc 
                  FROM emp, dept 
                  WHERE emp.deptno = dept.deptno AND sal >= 3000;
+### BETWEEN
+          SELECT ename, job, grade, sal 
+          FROM emp, salgrade 
+          WHERE sal 
+          BETWEEN losal AND hisal 
 
 # LINQ :
+***
+
 
         IEnumerable<myClass> query = from c in dataList
                             select c; 
