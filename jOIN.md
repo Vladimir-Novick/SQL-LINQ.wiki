@@ -1,10 +1,10 @@
 
-SQL:
+# SQL:
 
         Select * FROM MainTable T
         INNER JOIN Add_table pm ON pm.Id=T.Id
       
-LINQ: 
+# LINQ: 
 
         var query = MainTable.Join(Add_table,
                                 mainT => mainT.Id, // Primary Key
