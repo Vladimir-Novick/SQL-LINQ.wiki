@@ -1,0 +1,22 @@
+# SQL
+****
+             SELECT * FROM Customers
+                     ORDER BY Country;
+
+            SELECT * FROM Customers
+                     ORDER BY Country DESC;
+LINQ:
+*****
+             var items = from t in dataList
+                         orderby t.Key 
+                    select t;
+
+             var items = from t in dataList
+                         orderby t.Key descending
+                    select t;
+
+              var items= dataList.Where(x => x.Key > 0)
+                                .OrderBy(x => x.Key);
+
+             var items= dataList.Where(x => x.Key > 0)
+                                .OrderByDescending(x => x.Key);
