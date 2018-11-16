@@ -9,3 +9,13 @@
                  join lst2 in TYs on lst1.ID equals lst2.ID into yG
                  from y1 in yG.DefaultIfEmpty()
                  select new { X = lst1, Y =y1 }
+
+         var leftOuterJoin = TableA
+                             .GroupJoin(
+                                   TableB, 
+                                    a => a.Key,
+                                    b => b.Key,
+                                   (x, y) => new { TableA = x, TableA = y })
+                            .SelectMany(
+                                 x => x.TableB.DefaultIfEmpty(),
+                                (x, y) => new { TableA = x.TableA, TableB = y});
