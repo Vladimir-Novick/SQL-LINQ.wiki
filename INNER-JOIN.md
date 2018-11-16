@@ -12,6 +12,13 @@
                                 addT => addT.Id, // Foreign Key
                                 (mainT, addT) => new { data = mainT, meta = addT });
 
+        var innerJoin = TableA
+                .Join(
+                       TableB, 
+                       a => a.Key,
+                       b => b.Key,
+                  (x, y) => x);
+
         var groupJoin = dataList.GroupJoin(keyList,  //inner sequence
                                 std => std.StandardID, //outerKeySelector 
                                 s => s.StandardID,     //innerKeySelector
