@@ -1,0 +1,1 @@
+![sql join](https://github.com/Vladimir-Novick/SQL-LINQ/blob/master/sql_join.png)
