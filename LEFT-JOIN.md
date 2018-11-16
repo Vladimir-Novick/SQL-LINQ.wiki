@@ -2,6 +2,7 @@
              SELECT Customers.CustomerName, Orders.OrderID
                     FROM Customers
                     LEFT JOIN Orders ON Customers.CustomerID = Orders.CustomerID;
+![LEFT JOIN](https://github.com/Vladimir-Novick/SQL-LINQ/blob/master/left_join.png)
 
 ## LINQ
 
