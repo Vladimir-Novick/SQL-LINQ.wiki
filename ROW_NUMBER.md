@@ -1,4 +1,7 @@
-# Microsoft SQL SERVER 
+# SQL
+***
+
+### Microsoft SQL SERVER 
 ***
 
 ROW_NUMBER() function:
@@ -6,7 +9,7 @@ ROW_NUMBER() function:
          SELECT SalesOrderID, OrderDate,  
              ROW_NUMBER() OVER (ORDER BY OrderDate) AS RowNumber  
              FROM Sales.SalesOrderHeader; 
-# Oracle
+### Oracle
 ***
 
 ROWNUM standard virtual field
@@ -15,7 +18,7 @@ ROWNUM standard virtual field
                      FROM table_name
                      WHERE ROWNUM <= 20;   
 
-# PostgreSQL
+### PostgreSQL
 ***
 
    ROW_NUMBER() function:
@@ -25,7 +28,7 @@ ROWNUM standard virtual field
         FROM
         products;
 
-# MySQL 
+### MySQL 
 ***
 
 There is no function like ROW_NUMBER() in MySQL, but the way around is like below:
