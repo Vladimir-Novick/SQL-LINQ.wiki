@@ -18,3 +18,21 @@
                        str2 => str2, 
                       (str1, str2) => str1);
 
+      var innerJoin = from s in studentList // outer sequence
+                      join st in standardList //inner sequence 
+                      on s.StandardID equals st.StandardID // key selector 
+                      select new { // result selector 
+                                    StudentName = s.StudentName, 
+                                    StandardName = st.StandardName 
+                                };
+
+      var innerJoin = studentList.Join(// outer sequence 
+                      standardList,  // inner sequence 
+                      student => student.StudentID,    // outerKeySelector
+                      standard => standard.StandardID,  // innerKeySelector
+                      (student, standard) => new  // result selector
+                                    {
+                                        StudentName = student.StudentName,
+                                        StandardName = standard.StandardName
+                                    });
+
