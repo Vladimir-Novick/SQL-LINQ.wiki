@@ -20,3 +20,7 @@ LINQ:
 
              var items= dataList.Where(x => x.Key > 0)
                                 .OrderByDescending(x => x.Key);
+
+              var query = dataList.OrderBy(s => s.Key).ThenBy(s => s.Name);
+
+              var query = dataList.OrderBy(s => s.Key).ThenByDescending(s => s.Name);
