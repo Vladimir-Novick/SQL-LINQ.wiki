@@ -5,6 +5,10 @@
 
             SELECT * FROM Customers
                      ORDER BY Country DESC;
+
+            SELECT * FROM Customers
+                     ORDER BY Country ASC , City DESC;
+
 LINQ:
 *****
              var items = from t in dataList
