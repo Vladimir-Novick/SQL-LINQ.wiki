@@ -36,6 +36,15 @@ ToLookup is only applicable in Method syntax. ToLookup is not supported in the q
                               orderby sg.Key 
                                     select new { sg.Key, sg };
 
+### LINQ - GROUP BY and WHERE like HAVING:
+
+              var groups= from s in dataList
+                              where s.StandardID > 0
+                              group s by s.StandardID into sg
+                              where sg.Counts > 0
+                              orderby sg.Key 
+                                    select new { sg.Key, sg };
+
 ### LINQ - GROUP BY and WHERE: in Method syntax
 
                var groups= dataList.GroupBy(s => s.Key);
