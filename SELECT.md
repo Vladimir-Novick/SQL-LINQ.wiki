@@ -89,4 +89,7 @@
                             from word in phrase.Split(' ')  
                             select word;  
 
+                 IEnumerable<string> query2 = bouquets.SelectMany(bq => bq.Flowers); 
+
+
 
