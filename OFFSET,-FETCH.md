@@ -17,7 +17,18 @@
 
        SELECT *
            FROM table_expression
-          LIMIT 20 OFFSET 10
+          LIMIT 20 OFFSET 10;
+
+### Oracle
+***
+
+              SELECT colum1,column2
+                     FROM table_name
+                     WHERE ROWNUM >= 10 and ROWNUM < 30; 
+
+### MySql
+***
+              SELECT * FROM table WHERE searched LIMIT 20 OFFSET 10
 
 
 # LINQ
