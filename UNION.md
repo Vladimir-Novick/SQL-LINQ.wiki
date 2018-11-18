@@ -10,6 +10,8 @@
                                      WHERE ename = ‘Oranit’);
 ### LINQ
 
+              var result = dataList1.Union(dataList2);
+
                var data = DataList
                        .Select(x => new { x.date, x.total_usage_T1 })
                        .Union(dataList2.Select(x => new 
