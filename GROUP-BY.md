@@ -59,7 +59,7 @@ ToLookup is only applicable in Method syntax. ToLookup is not supported in the q
                             (std, stGroup) => new // resultSelector 
                             {
                                 groups= stGroup,
-                                Name = std.StandardName
+                                StandardID= std.StandardID
                             });
 
 
