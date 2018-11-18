@@ -23,6 +23,11 @@ LINQ:
                          orderby t.Key descending , t.Name
                     select t;
 
+            var items = from t in dataList
+                         orderby t.Key descending 
+                         orderby  t.Name
+                         select t;
+
               var items= dataList.Where(x => x.Key > 0)
                                 .OrderBy(x => x.Key);
 
