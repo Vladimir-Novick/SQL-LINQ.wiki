@@ -91,6 +91,19 @@
 
                  IEnumerable<string> query2 = bouquets.SelectMany(bq => bq.Flowers); 
 
+### XML
+
+            var customerList = (
+                from e in XDocument.Load("customers.xml").
+                          Root.Elements("customer")
+                select new Customer
+                {
+                    CustomerID = (string)e.Element("id"),
+                    CompanyName = (string)e.Element("name"),
+                    Phone = (string)e.Element("phone"),
+                    Fax = (string)e.Element("fax")
+                };
+             
 ### AsParallel
 
      var query = from item in studentList.AsParallel()
