@@ -137,6 +137,8 @@
 
 ### WithDegreeOfParallelism
 
+set max threads count
+
        var query = from item in studentList.AsParallel().WithDegreeOfParallelism(2)
             where Age  > 42
             select item;
