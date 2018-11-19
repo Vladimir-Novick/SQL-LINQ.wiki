@@ -12,6 +12,19 @@
 
        SELECT * FROM Table ORDER BY Key OFFSET 10 ROWS FETCH NEXT 20 ROWS ONLY;
 
+
+[Using ROW_NUMBER() function](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/ROW_NUMBER)
+
+      WITH OrderedOrders AS  
+      (  
+          SELECT SalesOrderID, OrderDate,  
+          ROW_NUMBER() OVER (ORDER BY OrderDate) AS RowNumber  
+          FROM Sales.SalesOrderHeader   
+      )   
+       SELECT SalesOrderID, OrderDate, RowNumber    
+       FROM OrderedOrders   
+       WHERE RowNumber BETWEEN 10 AND 20
+
 ### PostgreSQL
 ***
 
@@ -28,7 +41,7 @@
 
 ### MySql
 ***
-              SELECT * FROM table WHERE searched LIMIT 20 OFFSET 10
+              SELECT * FROM table LIMIT 20 OFFSET 10
 
 
 # LINQ
