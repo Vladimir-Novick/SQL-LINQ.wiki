@@ -91,5 +91,13 @@
 
                  IEnumerable<string> query2 = bouquets.SelectMany(bq => bq.Flowers); 
 
+### AsParallel
+
+      var filteredResult = studentList.AsParallel
+                                       .Where(s => s.Age > 12)
+                                       .Where(s => s.Age < 20);
+
+
+
 
 
