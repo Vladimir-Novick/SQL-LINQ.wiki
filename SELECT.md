@@ -93,9 +93,20 @@
 
 ### AsParallel
 
-      var filteredResult = studentList.AsParallel
+     var query = from item in studentList.AsParallel()
+              where Age  > 42
+              select item;
+
+      var query = studentList.AsParallel
                                        .Where(s => s.Age > 12)
                                        .Where(s => s.Age < 20);
+
+
+### WithDegreeOfParallelism
+
+       var query = from item in studentList.AsParallel().WithDegreeOfParallelism(2)
+            where Age  > 42
+            select item;
 
 
 
