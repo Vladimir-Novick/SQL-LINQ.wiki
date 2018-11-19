@@ -103,6 +103,26 @@
                     Phone = (string)e.Element("phone"),
                     Fax = (string)e.Element("fax")
                 };
+
+
+        var customerList = (
+                from e in XDocument.Load("customers.xml").
+                          Root.Elements("customer")
+                select new Customer
+                {
+                    CustomerID = (string)e.Element("id"),
+                    CompanyName = (string)e.Element("name"),
+                    Orders = (
+                        from o in e.Elements("orders").Elements("order")
+                        select new Order
+                        {
+                            OrderID = (int)o.Element("id"),
+                            OrderDate = (DateTime)o.Element("orderdate"),
+                            Total = (decimal)o.Element("total")
+                        })
+                        .ToArray()
+                }
+                ).ToList();
              
 ### AsParallel
 
