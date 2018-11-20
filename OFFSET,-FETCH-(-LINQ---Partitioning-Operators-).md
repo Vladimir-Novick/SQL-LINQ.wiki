@@ -49,6 +49,12 @@
 
         var query - dataList.Skip(10).Take(20);
 
+        var allButFirst4Numbers = numbers.Skip(4);
+
+        var firstSmallNumbers = numbers.TakeWhile((n, index) => n >= index);
+
+         var allButFirst3Numbers = numbers.SkipWhile(n => n % 3 != 0);
+
         IEnumerable<int> lowerGrades =
                  grades.OrderByDescending(grade => grade)
                 .SkipWhile(grade => grade >= 80);
