@@ -25,6 +25,15 @@
        FROM OrderedOrders   
        WHERE RowNumber BETWEEN 10 AND 20
 
+With subquery:
+
+      SELECT col1, col2 
+      FROM (
+         SELECT col1, col2, ROW_NUMBER() OVER (ORDER BY ID) AS RowNum
+         FROM MyTable
+      ) AS t1
+      WHERE t1.RowNum BETWEEN 10 AND 20
+
 ### PostgreSQL
 ***
 
