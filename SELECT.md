@@ -62,7 +62,7 @@ NOT
 
                var query = dataList.OrderBy(s => s.Key).ThenByDescending(s => s.Name);
 
-### Filter:
+### Filter ( where ):
 
                  IEnumerable<string> query = from word in words  
                             where word.Length == 3  
