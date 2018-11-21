@@ -13,6 +13,11 @@
                      FROM Orders
                      GROUP ВУ snum, odate
                      ORDER ВУ snum;
+ by column number:
+
+                   SELECT sname, comm
+                        FROM Salespeople
+                        ORDER ВУ 2 DESC;
 
 LINQ:
 *****
