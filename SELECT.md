@@ -20,6 +20,7 @@
                  FROM emp 
                  ORDER BY name DESC;
 ### WHERE
+
           SELECT ename, sal, dname, loc 
                  FROM emp, dept 
                  WHERE emp.deptno = dept.deptno AND sal >= 3000;
@@ -38,9 +39,21 @@ NOT
 # LINQ :
 ***
 
+          var items = from s in greetings
+                           where s.EndsWith("LINQ")
+                           select s;
 
         IEnumerable<myClass> query = from c in dataList
                             select c; 
+
+        int[] nums = numbers.Select(s => Int32.Parse(s)).OrderBy(s => s).ToArray();
+
+### Query a SQL Server Database 
+
+      var custs = from c in db.Customers
+                  where c.CityID == 100
+                  select c;
+
 
 ### Sort:
 
