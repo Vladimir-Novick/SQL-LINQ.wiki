@@ -8,3 +8,8 @@
 	    	              City = c.City,
 		              Country = c.Country
 	             }).AsEnumerable().Distinct();
+
+          List<Person> distinctPeople = allPeople
+                    .GroupBy(p => new {p.PersonId, p.FavoriteColor} )
+                    .Select(g => g.First())
+                    .ToList();
