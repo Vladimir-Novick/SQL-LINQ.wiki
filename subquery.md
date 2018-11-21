@@ -15,6 +15,11 @@
                        WHERE outer.cnum = inner.cnum
                  );
 
+      SELECT * FROM Salespeople
+               WHERE city IN
+                 (SELECT city
+                   FROM Customers);
+
 
 
 # LINQ
