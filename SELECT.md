@@ -48,6 +48,10 @@ NOT
 
         int[] nums = numbers.Select(s => Int32.Parse(s)).OrderBy(s => s).ToArray();
 
+OfType :
+
+        IEnumerable<string> names = arrayList.OfType<string>().Where(n => n.Length < 7);
+
 ### Query a SQL Server Database 
 
       var custs = from c in db.Customers
