@@ -9,6 +9,11 @@
             SELECT * FROM Customers
                      ORDER BY Country ASC , City DESC;
 
+            SELECT snum, odate, MAX(amt)
+                     FROM Orders
+                     GROUP ВУ snum, odate
+                     ORDER ВУ snum;
+
 LINQ:
 *****
              var items = from t in dataList
