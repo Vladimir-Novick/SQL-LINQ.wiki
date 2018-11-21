@@ -47,3 +47,8 @@ LINQ:
               var query = dataList.OrderBy(s => s.Key).ThenBy(s => s.Name);
 
               var query = dataList.OrderBy(s => s.Key).ThenByDescending(s => s.Name);
+
+with custom Comparer ( Interface IComparer<T> )
+
+             IEnumerable<string> namesByVToCRatio = presidents
+                       .OrderBy((s => s), my_customIComparerObject);
