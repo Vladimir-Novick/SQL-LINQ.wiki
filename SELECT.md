@@ -4,6 +4,10 @@
 
           SELECT ename, job, sal
                  FROM emp ;
+
+          SELECT •
+                 FROM emp;
+
 ### ORDER BY
           SELECT ename, job, sal
                  FROM emp 
