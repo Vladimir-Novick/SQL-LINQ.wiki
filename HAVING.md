@@ -6,6 +6,16 @@
                    WHERE job = ‘CLERK’ 
                    GROUP BY deptno 
                    HAVING MIN(sal) < 1000;
+ with subquery:
+
+         SELECT odate, SUM (amt)
+                FROM Orders a
+                GROUP ВУ odate
+                HAVING SUM (amt) >
+                    (SELECT 2000.00 + МАХ(amt)
+                     FROM Orders b
+                         WHERE a.odate = b.odate
+                );
 
 # LINQ
 ***
