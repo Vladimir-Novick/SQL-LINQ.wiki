@@ -8,6 +8,13 @@
          ) AS t1
       WHERE t1.RowNum BETWEEN 10 AND 20
 
+     SELECT • FROM Orders
+         WHERE snum =
+               (SELECT DISTINCT snum
+                      FROM Orders
+                      WHERE cnum = 2017
+               );
+
 # LINQ
 ***
 
