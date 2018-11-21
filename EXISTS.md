@@ -11,7 +11,16 @@
               );
 
 
-
+               SELECT • FROM Salespeople first
+                   WHERE EXISTS
+                         (SELECT • FROM Customers second
+                          WHERE first.snum = second.snum
+                                AND 1 <
+                               (SELECT COUNT(•)
+                                     FROM Orders
+                                     WHERE Orders.cnum = second.cnum
+                               )
+                          );
 
 # LINQ
 ***
