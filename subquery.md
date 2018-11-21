@@ -6,7 +6,14 @@
            SELECT col1, col2, ROW_NUMBER() OVER (ORDER BY ID) AS RowNum
            FROM MyTable
          ) AS t1
-      WHERE t1.RowNum BETWEEN 10 AND 20
+      WHERE t1.RowNum BETWEEN 10 AND 20;
+
+      SELECT • FROM Customers outer
+               WHERE 10/05/2017 IN
+                 (SELECT odate
+                       FROM Orders inner
+                       WHERE outer.cnum = inner.cnum
+                 );
 
 
 
