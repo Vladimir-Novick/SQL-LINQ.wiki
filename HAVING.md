@@ -6,6 +6,12 @@
                    WHERE job = ‘CLERK’ 
                    GROUP BY deptno 
                    HAVING MIN(sal) < 1000;
+
+          SELECT snum, MAX(amt)
+                  FROM Orders
+                  GROUP ВУ snum
+                  HAVING snum IN (1002, 1007)
+
  with subquery:
 
          SELECT odate, SUM (amt)
