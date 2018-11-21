@@ -24,7 +24,7 @@
           SELECT ename, job, grade, sal 
           FROM emp, salgrade 
           WHERE sal 
-          BETWEEN losal AND hisal 
+          BETWEEN 100 AND 200 
 
 # LINQ :
 ***
