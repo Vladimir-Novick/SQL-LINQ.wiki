@@ -9,6 +9,10 @@
                  WHERE inner.snum = outer.snum
                  AND inner.cnum <> outer.cnum
               );
+
+
+
+
 # LINQ
 ***
 
