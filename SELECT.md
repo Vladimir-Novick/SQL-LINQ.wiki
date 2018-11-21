@@ -8,6 +8,9 @@
           SELECT •
                  FROM emp;
 
+          SELECT snum, sname, city, comm • 100
+                 FROM Salespeople;
+
 ### ORDER BY
           SELECT ename, job, sal
                  FROM emp 
