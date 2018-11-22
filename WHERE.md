@@ -15,7 +15,7 @@ Where ( <> ,= , AND , OR )
         SELECT FirstName, LastName
         FROM Customers
         WHERE city <> 'London'
-            AND ( cid = 20 OR cid = 30 )
+            AND ( cid = 20 OR cid = 30 );
             
 
 Where Comparing Columns:
