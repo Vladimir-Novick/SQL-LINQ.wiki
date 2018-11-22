@@ -8,6 +8,8 @@
          ) AS t1
       WHERE t1.RowNum BETWEEN 10 AND 20;
 
+[with IN operator](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/IN-Operator)
+
       SELECT • FROM Customers outer
                WHERE 10/05/2017 IN
                  (SELECT odate
