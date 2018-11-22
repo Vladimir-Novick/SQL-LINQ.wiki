@@ -14,6 +14,11 @@ Joining Three Tables:
                  ON P.ProductSubcategoryKey = S.ProductSubcategoryKey
                INNER JOIN ProductCategory AS C
                  ON S.ProductCategoryKey = C.ProductCategoryKey
+
+JOIN operations in SQL Server are used to join two or more tables. However, JOIN operations cannot be used to join a table with the output of a table valued function in the Microsoft SQL Server ( T-SQL ).
+
+APPLY, PIVOT, and UNPIVOT are not ANSI operators; rather, they are extensions specific to
+T-SQL.
       
 # LINQ: 
 
