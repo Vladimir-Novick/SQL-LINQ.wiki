@@ -10,11 +10,13 @@
         FROM Customers
         WHERE city = 'London';
 
-Where <>
+Where ( <> ,= , AND , OR )
 
         SELECT FirstName, LastName
         FROM Customers
-        WHERE city <> 'London';
+        WHERE city <> 'London'
+            AND ( cid = 20 OR cid = 30 )
+            
 
 Where Comparing Columns:
 
