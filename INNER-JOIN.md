@@ -19,6 +19,14 @@ JOIN operations in SQL Server are used to join two or more tables. However, JOIN
 
 APPLY, PIVOT, and UNPIVOT are not ANSI operators; rather, they are extensions specific to
 T-SQL.
+
+### T-SQL
+
+      SELECT A.author_name, B.id, B.book_name, B.price
+          FROM Author A
+      CROSS APPLY fnGetPriceByID(A.Id) B
+
+This is similar to the INNER JOIN operation
       
 # LINQ: 
 
@@ -28,10 +36,6 @@ T-SQL.
                 join pet in pets on person equals pet.Owner
                 select new { OwnerName = person.FirstName, PetName = pet.Name };
 
-      var innerJoin = strList1.Join(strList2,
-                       str1 => str1, 
-                       str2 => str2, 
-                      (str1, str2) => str1);
 
       var innerJoin = from s in studentList // outer sequence
                       join st in standardList //inner sequence 
