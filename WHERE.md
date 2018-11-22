@@ -10,7 +10,7 @@
         FROM Customers
         WHERE city = 'London';
 
-Where ( <> ,= , AND , OR )
+Where ( <> ,= , AND , OR , >= , <= )
 
         SELECT FirstName, LastName
         FROM Customers
