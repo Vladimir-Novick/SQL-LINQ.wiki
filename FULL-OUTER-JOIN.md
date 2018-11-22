@@ -1,5 +1,6 @@
 # SQL
 ***
+FULL JOIN and FULL OUTER JOIN are the same.
 
            SELECT ProductSubcategoryName, ProductCategoryName
                   FROM ProductSubcategory as S
