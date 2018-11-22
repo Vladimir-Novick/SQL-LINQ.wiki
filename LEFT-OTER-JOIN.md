@@ -6,6 +6,8 @@ LEFT JOIN and LEFT OUTER JOIN are the same.
               FROM Customer C LEFT JOIN [Order] O
               ON O.CustomerId = C.Id;
 
+![LEFT JOIN](https://github.com/Vladimir-Novick/SQL-LINQ/blob/master/left_join1.png)
+
 
 # LINQ
 ***
