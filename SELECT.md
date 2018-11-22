@@ -31,6 +31,7 @@ NOT
                  WHERE NOT( emp.deptno = dept.deptno AND sal >= 3000 );
 
 ### BETWEEN
+
           SELECT ename, job, grade, sal 
           FROM emp, salgrade 
           WHERE sal 
