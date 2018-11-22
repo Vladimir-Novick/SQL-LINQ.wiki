@@ -5,7 +5,7 @@
         INNER JOIN Add_table pm ON pm.Id=T.Id
 ![INNER JOIN](https://github.com/Vladimir-Novick/SQL-LINQ/blob/master/inner_join.png)
 
-3 tables:
+Joining Three Tables:
 
         SELECT ProductName, ProductSubcategoryName,
                ProductCategoryName 
