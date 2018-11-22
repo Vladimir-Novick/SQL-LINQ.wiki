@@ -39,7 +39,8 @@ ToLookup is only applicable in Method syntax. ToLookup is not supported in the q
                var lookupResult = dataList.ToLookup(s => s.Key);
 
 
-### LINQ - GROUP BY and WHERE:
+
+[GROUP BY](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/GROUP-BY)
 
               var groups= from s in dataList
                               where s.StandardID > 0
