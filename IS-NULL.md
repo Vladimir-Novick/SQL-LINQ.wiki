@@ -3,11 +3,11 @@
         SELECT •
               FROM Customers
               WHERE city IS NULL;
-  NOT NULL
+ IS NOT NULL
 
         SELECT •
               FROM Customers
-              WHERE NOT city IS NULL;
+              WHERE  city IS NOT NULL;
 # LINQ
 ***
       var v = from i in dataList
