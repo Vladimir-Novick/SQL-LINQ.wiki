@@ -1,8 +1,14 @@
 # SQL
 ***
          SELECT sname, city
-                   FROM Salespeople
+                   FROM Customers
                    WHERE city = 'London';
+
+[top:](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/SELECT-TOP)
+
+        SELECT top 3 FirstName, LastName
+        FROM Customers
+        WHERE city = 'London';
 
 # LINQ
 
