@@ -23,6 +23,17 @@
                        GROUP BY deptno 
                        HAVING MIN(sal) < 1000;
 
+Grouping on Two Columns
+
+              SELECT ProductCategoryName, ProductSubcategoryName,
+                        COUNT(EnglishProductName) as [CountOfProducts] 
+                     FROM ProductCategory as C
+                     INNER JOIN ProductSubcategory as S
+                          ON C.ProductCategoryKey = S.ProductCategoryKey
+                     INNER JOIN Product as P
+                          ON S.ProductSubcategoryKey = P.ProductSubcategoryKey
+                     GROUP BY ProductCategoryName, ProductSubcategoryName
+
 # LINQ 
 
                var groups= from s in dataList
