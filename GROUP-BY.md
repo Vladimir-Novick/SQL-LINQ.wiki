@@ -5,9 +5,17 @@
                       WHERE job = ‘CLERK’ 
                       GROUP BY deptno;
 
+[with INNER JOIN](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/INNER-JOIN)
 
+               SELECT ProductCategoryName, COUNT(ProductSubcategoryName)
+                        as [Count Subcategories] 
+               FROM ProductCategory as C
+               INNER JOIN ProductSubcategory as S
+                    on C.ProductCategoryKey = S.ProductCategoryKey
+               WHERE ProductCategoryName <> 'Bikes'
+               GROUP BY EnglishProductCategoryName
 
-###  HAVING :
+[with HAVING](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/HAVING)
 
                 SELECT deptno, MIN(sal), MAX(sal)
                        FROM emp 
