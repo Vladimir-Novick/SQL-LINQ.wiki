@@ -10,6 +10,12 @@
         FROM Customers
         WHERE city = 'London';
 
+Where <>
+
+        SELECT FirstName, LastName
+        FROM Customers
+        WHERE city <> 'London';
+
 # LINQ
 
         IEnumerable<int> numsLessThanFour = nums
