@@ -11,7 +11,7 @@ RIGHT JOIN and RIGHT OUTER JOIN are the same.
 # LINQ
 ***
 
- var rightOuterJoin = from last in lastNames
+           var rightOuterJoin = from last in lastNames
                      join first in firstNames
                      on last.ID equals first.ID
                      into temp
