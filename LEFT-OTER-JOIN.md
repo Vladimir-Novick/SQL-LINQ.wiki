@@ -1,0 +1,21 @@
+# SQL
+***
+        SELECT OrderNumber, TotalAmount, FirstName, LastName, City, Country
+              FROM Customer C LEFT JOIN [Order] O
+              ON O.CustomerId = C.Id;
+
+
+# LINQ
+***
+
+        var leftOuterJoin = from first in firstNames
+                    join last in lastNames
+                    on first.ID equals last.ID
+                    into temp
+                    from last in temp.DefaultIfEmpty(new { first.ID, Name = default(string) })
+                    select new
+                    {
+                        first.ID,
+                        FirstName = first.Name,
+                        LastName = last.Name,
+                    };
