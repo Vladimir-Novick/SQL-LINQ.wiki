@@ -1,5 +1,7 @@
 # SQL
 ***
+RIGHT JOIN and RIGHT OUTER JOIN are the same.
+
           SELECT Orders.OrderID, Employees.LastName, Employees.FirstName
                 FROM Orders
                 RIGHT JOIN Employees ON Orders.EmployeeID = Employees.EmployeeID;
