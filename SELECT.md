@@ -39,6 +39,19 @@ NOT
           WHERE sal 
           BETWEEN 100 AND 200 
 
+Adding Strings:
+ MS SQL Server:
+
+            select firstname + ', ' + lastname as [Full Name] 
+                  from customer;
+
+Adding Strings:
+  Oracle, PostgreSQL 
+
+            select firstname || ', ' || lastname  [Full Name] 
+                  from customer
+
+
 # LINQ :
 ***
 
