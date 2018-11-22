@@ -1,5 +1,7 @@
 # SQL
 ***
+LEFT JOIN and LEFT OUTER JOIN are the same.
+
         SELECT OrderNumber, TotalAmount, FirstName, LastName, City, Country
               FROM Customer C LEFT JOIN [Order] O
               ON O.CustomerId = C.Id;
