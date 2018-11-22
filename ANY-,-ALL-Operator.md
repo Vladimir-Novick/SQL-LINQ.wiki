@@ -27,5 +27,6 @@
      bool r = array.All(item => item > 3);
 
 All and Any operator both check whether elements in a sequence satisfy a condition or not. 
+Return True if sequence is blank
 
 All operator is used to check whether all elements in a sequence satisfy given condition or not.
