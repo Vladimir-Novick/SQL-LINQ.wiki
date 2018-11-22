@@ -52,13 +52,19 @@ ToLookup is only applicable in Method syntax. ToLookup is not supported in the q
 
 
 
-[GROUP BY](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/GROUP-BY)
-
               var groups= from s in dataList
                               where s.StandardID > 0
                               group s by s.StandardID into sg
                               orderby sg.Key 
                                     select new { sg.Key, sg };
+
+              var list = dataList.GroupBy(s => s.Item1)
+                                .Select(r => new ListForUser()
+                                {
+                                    UserId = r.Key,
+                                    Songs = r.Select(t => t.Item2).ToList(),
+                                });
+
 
 ### LINQ - GROUP BY and WHERE like HAVING:
 
