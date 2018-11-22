@@ -11,5 +11,11 @@ one copy of the record, not both of them
 ***
       var c = a.Intersect(b);
 
+with custom comparer
+
+      var c = a.Intersect(b,NameComparer);
+
+
+
 
 
