@@ -4,6 +4,16 @@
         Select * FROM MainTable T
         INNER JOIN Add_table pm ON pm.Id=T.Id
 ![INNER JOIN](https://github.com/Vladimir-Novick/SQL-LINQ/blob/master/inner_join.png)
+
+3 tables:
+
+        select ProductName, ProductSubcategoryName,
+               ProductCategoryName 
+               from Product as P 
+               inner join ProductSubcategory as S
+                 on P.ProductSubcategoryKey = S.ProductSubcategoryKey
+               inner join ProductCategory as C
+                 on S.ProductCategoryKey = C.ProductCategoryKey
       
 # LINQ: 
 
