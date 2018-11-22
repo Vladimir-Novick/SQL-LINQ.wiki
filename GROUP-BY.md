@@ -23,7 +23,8 @@
                        GROUP BY deptno 
                        HAVING MIN(sal) < 1000;
 
-Grouping on Two Columns
+
+[Grouping on two Columns and INNER JOIN](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/INNER-JOIN)
 
               SELECT ProductCategoryName, ProductSubcategoryName,
                         COUNT(EnglishProductName) as [CountOfProducts] 
