@@ -2,6 +2,8 @@
 ***
             SELECT DISTINCT City,Country  FROM CustomersName;
 
+            SELECT COUNT(DISTINCT ProductSubcategoryKey) from Product;
+
 # LINQ
 ***
            var ccs = Customers.Select(c => new {
