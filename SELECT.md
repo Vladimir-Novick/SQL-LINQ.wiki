@@ -19,7 +19,8 @@
           SELECT ename, job, sal
                  FROM emp 
                  ORDER BY name DESC;
-### WHERE
+
+[WHERE](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/WHERE)
 
           SELECT ename, sal, dname, loc 
                  FROM emp, dept 
