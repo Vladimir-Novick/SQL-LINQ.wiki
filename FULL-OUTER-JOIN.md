@@ -11,13 +11,17 @@ FULL JOIN and FULL OUTER JOIN are the same.
                   FULL JOIN ProductCategory as C
            ON S.ProductCategoryKey = C.ProductCategoryKey;
 
+![FULL OUTER JOIN](https://github.com/Vladimir-Novick/SQL-LINQ/blob/master/full_join.png)
+
 #  LINQ
 
          var leftOuterJoin = from first in firstNames
                         join last in lastNames
                         on first.ID equals last.ID
                         into temp
-                        from last in temp.DefaultIfEmpty(new { first.ID, Name = default(string) })
+                        from last in temp.DefaultIfEmpty(
+                                   new { first.ID, Name = default(string) }
+                                 )
                         select new
                         {
                             first.ID,
@@ -28,7 +32,9 @@ FULL JOIN and FULL OUTER JOIN are the same.
                          join first in firstNames
                          on last.ID equals first.ID
                          into temp
-                         from first in temp.DefaultIfEmpty(new { last.ID, Name = default(string) })
+                         from first in temp.DefaultIfEmpty(
+                                  new { last.ID, Name = default(string) }
+                             )
                             select new
                             {
                               last.ID,
