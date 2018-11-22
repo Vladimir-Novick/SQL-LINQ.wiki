@@ -11,7 +11,8 @@
           SELECT snum, sname, city, comm • 100
                  FROM Salespeople;
 
-### ORDER BY
+[ORDER BY](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/ORDER-BY)
+
           SELECT ename, job, sal
                  FROM emp 
                  ORDER BY name;
