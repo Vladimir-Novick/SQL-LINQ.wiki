@@ -16,6 +16,13 @@ Where <>
         FROM Customers
         WHERE city <> 'London';
 
+Where Comparing Columns:
+
+        SELECT FirstName, LastName, orders, last
+        FROM Customers
+        WHERE orders > last;
+
+
 # LINQ
 
         IEnumerable<int> numsLessThanFour = nums
