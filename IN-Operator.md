@@ -3,6 +3,8 @@
       SELECT * FROM Customers
              WHERE Country IN ('Germany', 'France', 'UK');
 
+[with subquery](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/subquery)
+
       SELECT * FROM Customers
             WHERE Country IN (SELECT Country FROM Suppliers);
 
