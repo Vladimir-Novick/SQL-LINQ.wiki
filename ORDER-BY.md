@@ -14,7 +14,7 @@
                      GROUP ВУ snum, odate
                      ORDER BY odate;
 
- **by column number: ( MS SQL Server ) **
+**by column number: ( MS SQL Server )**
 
                    SELECT sname, comm
                         FROM Salespeople
