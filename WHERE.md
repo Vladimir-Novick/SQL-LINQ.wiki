@@ -11,6 +11,11 @@ ERROR:
 
             Msg 207, Level 16, State 1, Line 3
             Invalid column name 'orderyear'.
+correction:
+
+        SELECT orderid, YEAR(orderdate) AS orderyear
+              FROM Sales.Orders
+              WHERE YEAR(orderdate) > 2006;
 
 [top:](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/SELECT-TOP)
 
