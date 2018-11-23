@@ -11,6 +11,7 @@
           SELECT snum, sname, city, comm • 100
                  FROM Salespeople;
 
+[cross join](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/Cross-Join)
 
           SELECT a.cnum, b.cnum, c.cnum
                  FROM Customers а, Customers b,Customers c
