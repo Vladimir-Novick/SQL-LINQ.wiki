@@ -1,10 +1,8 @@
 # SQL
 
 **UNION** - this operation will allow you to join multiple datasets into one dataset and will remove any duplicates that exist. 
-Basically it is performing a DISTINCT operation across all columns in the result set.
 
-
-**UNION ALL** - this operation again allows you to join multiple datasets into one dataset, but it does not remove any duplicate rows. Because this does not remove duplicate rows this process is faster, but if you don't want duplicate records you will need to use the UNION operator instead.
+**UNION ALL** - this operation again allows you to join multiple datasets into one dataset, but it does not remove any duplicate rows. 
 
 
            SELECT sal FROM tel_aviv 
