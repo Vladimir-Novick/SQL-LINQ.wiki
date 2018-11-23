@@ -1,5 +1,6 @@
 # SQL
 ***
+HAVING like WHERE by GROUP BY
 
           SELECT deptno, MIN(sal), MAX(sal)
                    FROM emp 
@@ -11,6 +12,15 @@
                   FROM Orders
                   GROUP ВУ snum
                   HAVING snum IN (1002, 1007)
+
+with WHERE
+
+          SELECT empid, YEAR(orderdate) AS orderyear, COUNT(*) AS numorders
+               FROM Sales.Orders
+               WHERE custid = 71
+               GROUP BY empid, YEAR(orderdate)
+               HAVING COUNT(*) > 1
+               ORDER BY empid, orderyear;
 
  with subquery:
 
