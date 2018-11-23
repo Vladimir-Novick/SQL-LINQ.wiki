@@ -18,6 +18,8 @@
 		              Country = c.Country
 	             }).AsEnumerable().Distinct();
 
+[With GROUP BY](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/GROUP-BY)
+
           List<Person> distinctPeople = allPeople
                     .GroupBy(p => new {p.PersonId, p.FavoriteColor} )
                     .Select(g => g.First())
