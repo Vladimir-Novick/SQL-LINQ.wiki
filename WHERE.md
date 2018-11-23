@@ -4,12 +4,13 @@
                    FROM Customers
                    WHERE city = 'London';
 ERROR:
+
         SELECT orderid, YEAR(orderdate) AS orderyear
            FROM Sales.Orders
            WHERE orderyear > 2006;
 
-Msg 207, Level 16, State 1, Line 3
-Invalid column name 'orderyear'.
+            Msg 207, Level 16, State 1, Line 3
+            Invalid column name 'orderyear'.
 
 [top:](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/SELECT-TOP)
 
