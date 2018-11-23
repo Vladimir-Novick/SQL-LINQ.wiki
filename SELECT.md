@@ -11,6 +11,15 @@
           SELECT snum, sname, city, comm • 100
                  FROM Salespeople;
 
+
+          SELECT a.cnum, b.cnum, c.cnum
+                 FROM Customers а, Customers b,Customers c
+                 WHERE a.rating = 100
+                 AND b.rating = 200
+                 AND с.rating = 300;
+
+
+
 [ORDER BY](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/ORDER-BY)
 
           SELECT ename, job, sal
