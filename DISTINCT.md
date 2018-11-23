@@ -4,10 +4,12 @@
 
             SELECT COUNT(DISTINCT ProductSubcategoryKey) from Product;
 
+[With GROUP BY](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/GROUP-BY)
+
             SELECT empid,YEAR(orderdate) AS orderyear,
                       COUNT(DISTINCT custid) AS numcusts
                  FROM Sales.Orders
-            GROUP BY empid, YEAR(orderdate);
+                 GROUP BY empid, YEAR(orderdate);
 
 # LINQ
 ***
