@@ -49,17 +49,23 @@ NOT
           WHERE sal 
           BETWEEN 100 AND 200 
 
-Adding Strings:
+**Adding Strings:**
+
  MS SQL Server:
 
             select firstname + ', ' + lastname as [Full Name] 
                   from customer;
 
-Adding Strings:
   Oracle, PostgreSQL 
 
             select firstname || ', ' || lastname  [Full Name] 
-                  from customer
+                  from customer;
+
+MySQL:
+
+             select concat(ename, ' WORKS AS A ',job) as msg
+                   from
+                   where deptno=10;
 
 
 # LINQ :
