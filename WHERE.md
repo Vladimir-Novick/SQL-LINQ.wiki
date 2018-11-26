@@ -3,19 +3,15 @@
          SELECT sname, city
                    FROM Customers
                    WHERE city = 'London';
-ERROR:
 
-        SELECT orderid, YEAR(orderdate) AS orderyear
-           FROM Sales.Orders
-           WHERE orderyear > 2006;
+         SELECT *
+              FROM emp
+              WHERE deptno = 10
+                   OR comm IS NOT NUL
+                   OR sal <= 2000 AND deptno=20
 
-            Msg 207, Level 16, State 1, Line 3
-            Invalid column name 'orderyear'.
-correction:
 
-        SELECT orderid, YEAR(orderdate) AS orderyear
-              FROM Sales.Orders
-              WHERE YEAR(orderdate) > 2006;
+
 
 [top:](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/SELECT-TOP)
 
@@ -23,7 +19,7 @@ correction:
         FROM Customers
         WHERE city = 'London';
 
-<> ,= , AND , OR , >= , <= , < , > , NOT
+**<> ,= , AND , OR , >= , <= , < , > , NOT**
 
         SELECT FirstName, LastName
         FROM Customers
@@ -31,7 +27,7 @@ correction:
             AND ( cid = 20 OR cid = 30 );
             
 
-Where Comparing Columns:
+**Where - comparing columns:**
 
         SELECT FirstName, LastName, orders, last
         FROM Customers
