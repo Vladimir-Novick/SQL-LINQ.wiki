@@ -1,5 +1,10 @@
 # SQL
 ***
+       SELECT job, sal
+          FROM (select job, max(sal) sal
+                 FROM emp
+                 GROUP BY job) x;
+
 [with ROW_NUMBER function](https://github.com/Vladimir-Novick/SQL-LINQ/wiki/ROW_NUMBER)
 
       SELECT col1, col2 
