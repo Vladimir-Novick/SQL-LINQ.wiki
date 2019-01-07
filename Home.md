@@ -35,4 +35,11 @@
                              select n2.Length).First()
                       select n;
 
+### LINQ: Progressive Query Building
+           var filtered = names.Where(n => n.Contains ("a"));
+           var sorted= filtered.OrderBy (n => n);
+           var query = sorted.Select (n => n.ToUpper());
+
+
+
 
