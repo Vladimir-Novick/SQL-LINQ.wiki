@@ -40,6 +40,10 @@
            var sorted= filtered.OrderBy (n => n);
            var query = sorted.Select (n => n.ToUpper());
 
+### LINQ: Projection Strategies
+            var query = from item in temp
+                        where item.Vowelless.Length > 2
+                        **select item.Original;**
 
 
 
