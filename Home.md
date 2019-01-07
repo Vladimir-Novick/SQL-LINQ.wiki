@@ -11,3 +11,12 @@
                       .Where(n => n.Contains ("a"))
                       .OrderBy (n => n.Length)
                       .Select (n => n.ToUpper());
+
+### Query Expression
+              var query =
+                       from n in names
+                       where n.Contains ("a")
+                       orderby n.Length
+                       select n.ToUpper();
+
+
