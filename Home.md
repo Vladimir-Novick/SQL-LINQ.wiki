@@ -79,3 +79,26 @@ There are two IQueryable<T> implementations in the .NET Framework and .NET CORE:
                      .Where (article => 
                           wordCounter.Matches (article.Abstract).Count < 100);
 
+### LINQ with let keyword
+            from n in names
+            where n.Length > 3
+            let u = n.ToUpper()
+            where u.EndsWith ("Y")
+            select u;
+
+### LINQ - Join in EF
+         var dataContext = new ObjectContext (EntityConnectionString);  
+
+         var query = 
+               from c in dataContext.Customers
+               join p in dataContext.Purchases on c.ID equals p.CustomerID
+               select new { c.Name,  p.Description };
+
+### LINQ Joining on multiple keys
+
+              from x in customers
+              join y in purchases  on new { K1 = x.Prop1, K2 = x.Prop2 }
+                               equals new { K1 = y.Prop3, K2 = y.Prop4 }
+              select new { x.Prop1,  x.Prop2 , y.description };
+
+
