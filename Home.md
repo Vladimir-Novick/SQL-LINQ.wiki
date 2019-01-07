@@ -61,17 +61,18 @@ There are two IQueryable<T> implementations in the .NET Framework and .NET CORE:
                                  orderby c.Name.Length
                                  select c.Name.ToUpper();
 
-### LINQ:  Combining Interpreted and Local Queries 
-                  DataContext dataContext = new DataContext (ConnectionString);
-                  Table<Customer> customers = dataContext.GetTable <Customer>();
+### LINQ to SQL :  Combining Interpreted and Local Queries 
+                  var context = new DataContext (ConnectionString);
+                  var customers = context.GetTable <Customer>();
 
                  var query = customers.Select (c => c.Name.ToUpper())
                                   .OrderBy (n => n)
                                   .Pair()
                                   .Select ((n, i) =>  i.ToString() + ") " + n);
-### LINQ with EF
+### LINQ with EF 
            Regex wordCounter = new Regex (@"\b(\w|[-'])+\b");
-       
+           var dataContext = new ObjectContext (EntityConnectionString);       
+
            var query = dataContext.Articles
                      .Where (article => article.Topic == "customer")
                      .AsEnumerable()
