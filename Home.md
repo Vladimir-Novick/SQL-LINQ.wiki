@@ -6,17 +6,19 @@
 
 [Language Integrated Query (LINQ)](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/linq/) - is the name for a set of technologies based on the integration of query capabilities directly into the C# language 
 
-### Fluent Syntax
+### LINQ: Fluent Syntax
              var query = names
                       .Where(n => n.Contains ("a"))
                       .OrderBy (n => n.Length)
                       .Select (n => n.ToUpper());
 
-### Query Expression
+### LINQ: Query Expression
               var query =
                        from n in names
                        where n.Contains ("a")
                        orderby n.Length
                        select n.ToUpper();
 
+### LINQ:  Mixed-Syntax Queries
+             var first = (from n in names orderby n select n).First();
 
