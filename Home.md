@@ -43,7 +43,7 @@
 ### LINQ: Projection Strategies
             var query = from item in temp
                         where item.Vowelless.Length > 2
-                        **select item.Original;**
+                        select item.Original;
 
 
 
