@@ -85,6 +85,19 @@
                            { c.Name, p.Description, p.Price }
                         );
 
+### GroupBy
+            var query =
+                    files.GroupBy (file => Path.GetExtension (file), 
+                                   file => file.ToUpper())
+                         .OrderBy (grouping => grouping.Key);
+
+            var query =
+                     from file in files
+                     group file.ToUpper() by Path.GetExtension (file) 
+                                into grouping
+                     orderby grouping.Key
+                     select grouping;
+
 ##  Interpreted Queries
 There are two IQueryable<T> implementations in the .NET Framework and .NET CORE:
   * LINQ to SQL
