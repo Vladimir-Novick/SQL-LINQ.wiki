@@ -76,6 +76,15 @@
                      join pi in purchaseItems on p.ID equals pi.PurchaseID
                      select new { c.Prop1,  p.Prop2 , pi.description };
 
+### Joining in fluent syntax
+            var query = customers.Join (
+                           purchases,
+                           c => c.ID,
+                           p => p.CustomerID,
+                           (c, p) => new
+                           { c.Name, p.Description, p.Price }
+                        );
+
 ##  Interpreted Queries
 There are two IQueryable<T> implementations in the .NET Framework and .NET CORE:
   * LINQ to SQL
