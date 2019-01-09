@@ -85,6 +85,18 @@
                            { c.Name, p.Description, p.Price }
                         );
 
+### Flat outer joins
+            var query = from c in customers
+                        join p in purchases on c.ID 
+                                      equals p.CustomerID 
+                        into custPurchases
+                        from cp in custPurchases.DefaultIfEmpty()
+                        select new
+                             {
+                               CustName = c.Name,
+                               Price = cp == null ? (decimal?) null : cp.Price
+                             };
+
 ### GroupBy
             var query =
                     files.GroupBy (file => Path.GetExtension (file), 
